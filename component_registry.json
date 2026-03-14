@@ -1,0 +1,26 @@
+{
+  "generated_at": "2026-03-14T05:34:48.360423+00:00",
+  "figma_file_id": "4neVKafwGvtqvic6dZJS2S",
+  "figma_file_name": "NextJS -2025 (main) (Copy)",
+  "components": {
+    "9553:707": {
+      "name": "ContentManagement",
+      "file_path": "src/components/ContentManagement.tsx",
+      "figma_node_type": "FRAME",
+      "code_hash": "12f38190ffcb3abdd60fc4b1209372bb",
+      "last_updated": "2026-03-14T05:34:48.360423+00:00",
+      "dependencies": []
+    }
+  },
+  "pages": {
+    "root_page": {
+      "name": "Home",
+      "file_path": "src/app/page.tsx",
+      "code_hash": "4128f683e74d1e084a97bd9406b91ab5",
+      "last_updated": "2026-03-14T05:34:48.360423+00:00",
+      "dependencies": [
+        "src/components/ContentManagement.tsx"
+      ]
+    }
+  }
+}
